@@ -1,2 +1,30 @@
-# generated-site-118024-uyc
-AI-generated website: Create a professional business website for a consulting firm...
+# 689b34af47300630184028ab
+
+This Next.js website was generated using AI enhancement with multi-page support.
+
+## Pages
+
+- **Home** (/): 4 components
+
+## Statistics
+
+- **Total Pages**: 1
+- **Total Components**: 4
+- **Generated**: 2025-08-12T12:35:04.867Z
+
+## Getting Started
+
+1. Install dependencies:
+```bash
+npm install
+```
+
+2. Run development server:
+```bash
+npm run dev
+```
+
+3. Open [http://localhost:3000](http://localhost:3000)
+
+---
+Generated with AI Website Builder
